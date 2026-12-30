@@ -1,0 +1,4 @@
+.DS_Store
+.douyin-interact-bridge-cli/
+*.zip
+node_modules/
